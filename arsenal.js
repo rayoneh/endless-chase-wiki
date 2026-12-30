@@ -106,6 +106,10 @@ var Q = {
       return [img('equip_' + s.toLowerCase(), '', 32) + esc(T(l).slots[s]), esc(u.peca_da[s]), f(1, 0), f(J.nivelMax, 3)];
     }), 'comfoto');
   },
+  custo: function (l, o) { // o: arma (fragmentos do nível dela) ou peca (pontos). O preço do próximo nível
+    var u = U(l);
+    return tabela([u.nivel_item].concat(T(l).raridades), [1, 10, 20, 30, 40, J.nivelMax - 1].map(function (n) { return [String(n)].concat(J.melhoria[o].map(function (c) { return Math.ceil(c * (1 + n / 50) - 1e-9); })); }), 'curta');
+  },
   raridades: function (l) {
     var u = U(l);
     return tabela([u.degrau].concat(T(l).raridades), [1, 3, 5, 8, 10, 12, 15].map(function (g) { return [String(g)].concat(J.chances[g].map(function (c) { return c ? pct(l, c, 1) : '0%'; })); }), 'curta');

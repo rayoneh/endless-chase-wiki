@@ -17,7 +17,7 @@ WIKI.textos.pt.ui.v = {
   b: {
     guerreiro: {
       principal: ['Baluarte de magma', 'As duas armas e as quatro peças do Baluarte Rubro foram feitas para andar juntas. O Magma fica 50% mais forte, outra poça nasce embaixo de Murdan e, por 4 segundos, os espinhos da couraça batem em dobro. Nas lutas simuladas, nenhuma mistura de peças foi mais longe com estas armas.', 'segure o grupo com a Lança do Bastião e solte a skill quando vários forem atacar juntos. Troque para a Lâmina Rubra para acender a poça: a skill dela também cura Murdan. Guarde a habilidade Muralha para os golpes grandes dos chefes.'],
-      comeco: ['Martelo e paredão', 'As duas armas já vêm na mochila de um jogo novo. Terra e Gelo fazem o Paredão, um escudo que protege por 4 segundos enquanto você aprende os golpes dos inimigos. Nas simulações, esta dupla foi mais longe que a que Murdan recebe na primeira vez.', 'marque o inimigo de longe com a lança e feche a reação com o martelo, que bate bem mais forte. O golpe dele demora, então espere uma abertura. A habilidade Muralha segura os golpes grandes.'],
+      comeco: ['Martelo e paredão', 'Um jogo novo já traz estas duas armas, para usar até caírem outras iguais. Terra e Gelo fazem o Paredão, um escudo que protege por 4 segundos enquanto você aprende os golpes dos inimigos. Nas simulações, esta dupla foi mais longe que a que Murdan recebe na primeira vez.', 'marque o inimigo de longe com a lança e feche a reação com o martelo, que bate bem mais forte. O golpe dele demora, então espere uma abertura. A habilidade Muralha segura os golpes grandes.'],
       outra: ['Muro de gelo', 'O mesmo conjunto, com a Espada de Gelo no lugar da Lâmina Rubra. A skill faz três espadas girarem em volta de Murdan e congela quem chega perto. O Paredão ainda dá um escudo. O efeito do conjunto inteiro fica sem uso, porque só vale para o Magma, mas as peças continuam rendendo mais com Murdan.', 'solte a skill e ande para dentro do grupo com as espadas girando. Troque para a Lança do Bastião quando quiser o escudo.'],
       reliquia: ['Última Muralha', 'A Marreta da Muralha foi a arma que mais levou Murdan longe nas simulações. A skill solta quatro abalos em volta dele. A Espada de Gelo reage com o Fogo dela, e o alvo sofre 30% a mais por 4 segundos. As Grevas do Baluarte entram no lugar das botas da relíquia porque diminuem o dano sofrido.', 'congele o grupo com a skill da espada, troque para a marreta e solte os abalos enquanto o Choque térmico durar. Até a relíquia cair, use a recomendada.']
     },
@@ -29,13 +29,13 @@ WIKI.textos.pt.ui.v = {
     },
     maga: {
       principal: ['Véu fervente', 'O Véu Astral inteiro deixa a Fervura 50% mais forte. A cada vez, a skill volta 2 segundos antes, as habilidades 3 segundos antes, e uma barreira segura 14% da vida. Para a heroína com menos vida, isso pesa muito: foi quase 4 degraus além da melhor mistura de peças com estas armas.', 'solte o cardume com o Cajado da Maré e troque para o Cajado do Cometa: os cometas caem em área e fecham a reação. Volte para o da Maré e repita. Use a habilidade Barreira sempre que ela voltar: foi o que mais ajudou Lumira nas simulações.'],
-      comeco: ['Gelo e água', 'As duas armas já vêm na mochila de um jogo novo. Um golpe da besta já marca, e a Geleira congela o inimigo e depois estilhaça.', 'atire de longe com a besta. Quando chegarem perto, troque para o cajado: a skill solta três ondas em volta de Lumira, que fecham a reação. Abra a Barreira o quanto antes na árvore.'],
+      comeco: ['Gelo e água', 'Um jogo novo já traz estas duas armas, para usar até caírem outras iguais. Um golpe da besta já marca, e a Geleira congela o inimigo e depois estilhaça.', 'atire de longe com a besta. Quando chegarem perto, troque para o cajado: a skill solta três ondas em volta de Lumira, que fecham a reação. Abra a Barreira o quanto antes na árvore.'],
       outra: ['Caldeirão', 'Uma Lumira que luta de perto, com o mesmo conjunto e a mesma reação. A skill da Adaga de Água cura, e a do Martelo de Fogo derrama ferro quente no chão. Nas simulações, empatou com a recomendada. Pede mais cuidado, porque ela tem a menor vida dos quatro.', 'fique perto com a adaga e use a skill para se curar. Troque para o martelo para fechar a reação e recue quando a barreira acabar.'],
       reliquia: ['Constelação Partida', 'As quatro peças da relíquia fazem as skills voltarem mais cedo e às vezes saírem duas vezes. A skill da Foice de Terra fere em volta e cura, e a da Foice da Constelação derruba cinco estrelas. Juntas elas fazem o Abalo, que cancela o golpe dos inimigos. Nas simulações, foi mais de 1 degrau além da recomendada.', 'fique com a Foice de Terra na mão e solte a skill no meio do grupo. Troque para a da Constelação, derrube as estrelas e volte. Até as peças caírem, use a recomendada.']
     },
     arcano: {
       principal: ['Curto na Fenda', 'A Fenda Viva inteira deixa o Curto-circuito 50% mais forte e devolve a esquiva na hora. Cyfren ainda passa 1 segundo sem levar dano e ataca 15% mais rápido por 4 segundos. Foi uns 2 degraus além da melhor mistura de peças com estas armas.', 'junte os inimigos com a skill do Corte do Vazio e troque para o Cajado do Relâmpago: o raio salta entre eles e fecha a reação. Esquive logo depois, porque o próximo corte da esquiva sai 6 vezes mais forte.'],
-      comeco: ['Terreno firme', 'As duas armas já vêm na mochila de um jogo novo. Um golpe do martelo já marca, e o Paredão protege Cyfren por 4 segundos. Nas simulações, esta dupla foi mais longe que a que ele recebe na primeira vez.', 'alterne as duas para manter o escudo de pé. A lança acerta de mais longe, e o martelo é para quando houver uma abertura.'],
+      comeco: ['Terreno firme', 'Um jogo novo já traz estas duas armas, para usar até caírem outras iguais. Um golpe do martelo já marca, e o Paredão protege Cyfren por 4 segundos. Nas simulações, esta dupla foi mais longe que a que ele recebe na primeira vez.', 'alterne as duas para manter o escudo de pé. A lança acerta de mais longe, e o martelo é para quando houver uma abertura.'],
       outra: ['Colheita de gelo', 'Foi quase 2 degraus além da recomendada nas simulações. A Espada de Gelo congela quem chega perto, a skill da Foice de Terra cura, e o Paredão dá um escudo. São três peças da Fenda Viva com as Grevas do Baluarte, que diminuem o dano sofrido. Em troca, Cyfren luta colado o tempo todo e perde o efeito do conjunto inteiro.', 'entre no grupo com as espadas girando e troque para a foice quando precisar de vida ou do escudo.'],
       reliquia: ['Entre Dois Mundos', 'Só o Punho dos Dois Mundos entra aqui, com três peças da Fenda Viva e as Grevas do Baluarte. Com Cyfren, as outras peças da relíquia não renderam mais que essas. Nas simulações foi uns 2 degraus além da recomendada, quase o mesmo que a Colheita de gelo, que não precisa de relíquia.', 'gire as espadas de gelo no meio do grupo e troque para o Punho: a skill leva Cyfren para trás do inimigo e acerta também quem estiver em volta. Até o Punho cair, use uma das outras.']
     }
@@ -52,7 +52,7 @@ WIKI.textos.en.ui.v = {
   b: {
     guerreiro: {
       principal: ['Magma bulwark', 'The two weapons and four pieces of the Crimson Bulwark were made to go together. Magma gets 50% stronger, a second pool opens under Murdan, and for 4 seconds the thorns on his armor hit twice as hard. In simulated fights, no mix of gear went further with these weapons.', 'hold the group with the Bastion Spear and use its skill when several enemies are about to attack. Swap to the Crimson Blade to light the pool: its skill also heals Murdan. Save the Rampart ability for a boss’s big hits.'],
-      comeco: ['Hammer and rock', 'Both weapons are already in your bag in a new game. Earth and Ice make Rock wall, a shield that protects you for 4 seconds while you learn enemy attacks. In simulations, this pair went further than the one Murdan gets the first time.', 'mark the enemy from a distance with the spear and complete the reaction with the hammer, which hits much harder. Its swing is slow, so wait for an opening. The Rampart ability holds off big hits.'],
+      comeco: ['Hammer and rock', 'A new game already gives you these two weapons, to use until matching ones drop. Earth and Ice make Rock wall, a shield that protects you for 4 seconds while you learn enemy attacks. In simulations, this pair went further than the one Murdan gets the first time.', 'mark the enemy from a distance with the spear and complete the reaction with the hammer, which hits much harder. Its swing is slow, so wait for an opening. The Rampart ability holds off big hits.'],
       outra: ['Wall of ice', 'The same set, with the Ice Sword in place of the Crimson Blade. Its skill sends three swords circling around Murdan and freezes anyone who gets close. Rock wall adds a shield on top. The whole-set effect goes unused, because it only works with Magma, but the pieces are still worth more on Murdan.', 'use the skill and walk into the group with the swords spinning. Swap to the Bastion Spear when you want the shield.'],
       reliquia: ['The Last Wall', 'The Sledge of the Wall is the weapon that took Murdan the furthest in simulations. Its skill releases four quakes around him. The Ice Sword reacts with its Fire, and the target takes 30% more damage for 4 seconds. The Bulwark boots replace the relic’s because they reduce the damage you take.', 'freeze the group with the sword’s skill, swap to the sledge, and release the quakes while Thermal shock lasts. Until the relic drops, use the recommended build.']
     },
@@ -64,13 +64,13 @@ WIKI.textos.en.ui.v = {
     },
     maga: {
       principal: ['Boiling veil', 'The whole Astral Veil makes Boil 50% stronger. Each time, the skill comes back 2 seconds sooner, abilities 3 seconds sooner, and a barrier absorbs 14% of her health. That matters a lot for the hero with the least health: it went almost 4 steps beyond the best mix of gear with these weapons.', 'release the shoal with the Tide Staff and swap to the Comet Staff: its comets hit an area and complete the reaction. Go back to the Tide Staff and repeat. Use the Barrier ability whenever it is ready: nothing helped Lumira more in simulations.'],
-      comeco: ['Ice and water', 'Both weapons are already in your bag in a new game. A single crossbow hit marks the enemy, and Glacier freezes them and then shatters.', 'shoot from afar with the crossbow. When enemies get close, swap to the staff: its skill sends out three waves around Lumira that complete the reaction. Unlock Barrier in the tree as early as you can.'],
+      comeco: ['Ice and water', 'A new game already gives you these two weapons, to use until matching ones drop. A single crossbow hit marks the enemy, and Glacier freezes them and then shatters.', 'shoot from afar with the crossbow. When enemies get close, swap to the staff: its skill sends out three waves around Lumira that complete the reaction. Unlock Barrier in the tree as early as you can.'],
       outra: ['Cauldron', 'A Lumira who fights up close, with the same set and the same reaction. The Water Dagger’s skill heals her, and the Fire Hammer’s pours hot iron on the ground. In simulations, it tied with the recommended build. It asks for more care, because she has the least health of the four.', 'stay close with the dagger and use its skill to heal. Swap to the hammer to complete the reaction, and back away when the barrier runs out.'],
       reliquia: ['Broken Constellation', 'The relic’s four pieces make skills come back sooner and sometimes go off twice. The Earth Scythe’s skill hurts everyone nearby and heals, and the Constellation Scythe’s drops five stars. Together they make Tremor, which cancels enemy attacks. In simulations, it went more than 1 step beyond the recommended build.', 'keep the Earth Scythe in hand and use its skill in the middle of the group. Swap to the Constellation Scythe, drop the stars, and go back. Until the pieces drop, use the recommended build.']
     },
     arcano: {
       principal: ['Short in the Rift', 'The whole Living Rift makes Short circuit 50% stronger and brings your dodge back at once. Cyfren also takes no damage for 1 second and attacks 15% faster for 4 seconds. It went about 2 steps beyond the best mix of gear with these weapons.', 'pull enemies together with the Void Cut’s skill and swap to the Lightning Staff: the bolt jumps between them and completes the reaction. Dodge right after, because the next dodge cut is 6 times stronger.'],
-      comeco: ['Solid ground', 'Both weapons are already in your bag in a new game. A single hammer hit marks the enemy, and Rock wall protects Cyfren for 4 seconds. In simulations, this pair went further than the one he gets the first time.', 'alternate between the two to keep the shield up. The spear hits from farther away, and the hammer is for when there is an opening.'],
+      comeco: ['Solid ground', 'A new game already gives you these two weapons, to use until matching ones drop. A single hammer hit marks the enemy, and Rock wall protects Cyfren for 4 seconds. In simulations, this pair went further than the one he gets the first time.', 'alternate between the two to keep the shield up. The spear hits from farther away, and the hammer is for when there is an opening.'],
       outra: ['Ice harvest', 'It went almost 2 steps beyond the recommended build in simulations. The Ice Sword freezes anyone who gets close, the Earth Scythe’s skill heals, and Rock wall gives a shield. It uses three pieces of the Living Rift with the Bulwark boots, which reduce the damage you take. In return, Cyfren fights up close the whole time and loses the whole-set effect.', 'walk into the group with the swords spinning, and swap to the scythe when you need health or the shield.'],
       reliquia: ['Between Two Worlds', 'Only the Fist of Two Worlds is used here, with three pieces of the Living Rift and the Bulwark boots. On Cyfren, the other relic pieces did no better than these. In simulations it went about 2 steps beyond the recommended build, almost the same as Ice harvest, which needs no relic.', 'spin the ice swords in the middle of the group and swap to the Fist: its skill takes Cyfren behind the enemy and also hits anyone nearby. Until the Fist drops, use one of the others.']
     }
@@ -87,7 +87,7 @@ WIKI.textos.zh.ui.v = {
   b: {
     guerreiro: {
       principal: ['岩浆壁垒', '赤红壁垒的两把武器和四件装备本就是一体。岩浆的威力提高 50%，穆尔丹脚下还会出现另一滩岩浆，并在 4 秒内让护甲的荆棘伤害翻倍。在模拟战斗中，搭配这两把武器时，没有任何混搭装备走得更远。', '用壁垒长枪顶住敌群，等多名敌人同时出手时使用技能。切换到赤红之刃点燃岩浆，它的技能还能治疗穆尔丹。把英雄技能“壁垒”留给首领的重击。'],
-      comeco: ['重锤与岩壁', '新游戏的背包里已经有这两把武器。土与冰会形成岩壁，这面护盾保护你 4 秒，让你有时间熟悉敌人的招式。在模拟中，这对武器比穆尔丹最初获得的组合走得更远。', '用长枪在远处标记敌人，再用伤害高得多的土锤完成反应。土锤出手较慢，请等待空当。英雄技能“壁垒”可以抵挡重击。'],
+      comeco: ['重锤与岩壁', '新游戏一开始就有这两把武器，可以先用着，等掉落同款再替换。土与冰会形成岩壁，这面护盾保护你 4 秒，让你有时间熟悉敌人的招式。在模拟中，这对武器比穆尔丹最初获得的组合走得更远。', '用长枪在远处标记敌人，再用伤害高得多的土锤完成反应。土锤出手较慢，请等待空当。英雄技能“壁垒”可以抵挡重击。'],
       outra: ['冰之城墙', '同一套装，把赤红之刃换成冰剑。它的技能让三把剑环绕穆尔丹旋转，冻结靠近的敌人，岩壁还会提供护盾。整套效果只对岩浆生效，所以在这里用不上，但这些部件由穆尔丹使用时数值依然更高。', '使用技能，带着旋转的剑走进敌群。需要护盾时切换到壁垒长枪。'],
       reliquia: ['最后的城墙', '在模拟中，城墙重锤是让穆尔丹走得最远的武器。它的技能会以他为中心放出四道震波。冰剑能与它的火元素反应，使目标在 4 秒内多受 30% 的伤害。鞋子使用赤红壁垒的部件，而不是圣物的，因为它能减少受到的伤害。', '用冰剑的技能冻结敌群，切换到重锤，在热冲击持续期间放出震波。圣物掉落之前，先使用推荐配装。']
     },
@@ -99,13 +99,13 @@ WIKI.textos.zh.ui.v = {
     },
     maga: {
       principal: ['沸腾之纱', '整套星界之纱让沸腾的威力提高 50%。每次触发时，武器技能提前 2 秒恢复，英雄技能提前 3 秒恢复，还会获得可吸收 14% 生命值的屏障。对生命值最低的英雄来说，这非常重要：搭配这两把武器时，它比最好的混搭装备多走了将近 4 阶。', '用潮汐法杖放出鱼群，再切换到彗星法杖：彗星会命中一片区域并完成反应。然后换回潮汐法杖，如此反复。英雄技能“屏障”一冷却好就用：在模拟中，它对露米拉的帮助最大。'],
-      comeco: ['冰与水', '新游戏的背包里已经有这两把武器。弩只需命中一次就能标记敌人，冰川会冻结敌人，随后碎裂。', '用弩在远处射击。敌人靠近时切换到法杖，它的技能会在露米拉周围放出三道浪并完成反应。请尽早在技能树中解锁屏障。'],
+      comeco: ['冰与水', '新游戏一开始就有这两把武器，可以先用着，等掉落同款再替换。弩只需命中一次就能标记敌人，冰川会冻结敌人，随后碎裂。', '用弩在远处射击。敌人靠近时切换到法杖，它的技能会在露米拉周围放出三道浪并完成反应。请尽早在技能树中解锁屏障。'],
       outra: ['大釜', '更偏近战的露米拉，套装和反应都相同。水匕首的技能可以治疗，火锤的技能会把滚烫的铁水倒在地上。在模拟中，它与推荐配装不相上下。 它需要更加小心，因为她是四人中生命值最低的。', '手持匕首贴近敌人，用技能恢复生命。切换到火锤完成反应，屏障消失后就后退。'],
       reliquia: ['破碎星座', '圣物的四件装备让技能更快恢复，有时还会连续施放两次。土镰刀的技能会伤害周围敌人并治疗自己，星座之镰的技能会落下五颗星辰。两者一起触发震荡，打断敌人的攻击。在模拟中，它比推荐配装多走了 1 阶以上。', '手持土镰刀，在敌群中间使用技能。切换到星座之镰落下星辰，再换回来。部件掉落之前，先使用推荐配装。']
     },
     arcano: {
       principal: ['裂隙短路', '整套活体裂隙让短路的威力提高 50%，并立即恢复闪避。塞弗伦还会在 1 秒内不受伤害，并在 4 秒内攻击速度提高 15%。搭配这两把武器时，它比最好的混搭装备多走了约 2 阶。', '用虚空斩的技能把敌人聚到一起，再切换到闪电法杖：闪电会在敌人之间跳跃并完成反应。随后立即闪避，因为下一次闪避斩击的威力是 6 倍。'],
-      comeco: ['坚实地面', '新游戏的背包里已经有这两把武器。土锤只需命中一次就能标记敌人，岩壁会保护塞弗伦 4 秒。在模拟中，这对武器比他最初获得的组合走得更远。', '交替使用两把武器，让护盾保持下去。长枪的攻击距离更远，土锤留到有空当时再用。'],
+      comeco: ['坚实地面', '新游戏一开始就有这两把武器，可以先用着，等掉落同款再替换。土锤只需命中一次就能标记敌人，岩壁会保护塞弗伦 4 秒。在模拟中，这对武器比他最初获得的组合走得更远。', '交替使用两把武器，让护盾保持下去。长枪的攻击距离更远，土锤留到有空当时再用。'],
       outra: ['冰之收获', '在模拟中，它比推荐配装多走了将近 2 阶。冰剑会冻结靠近的敌人，土镰刀的技能可以治疗，岩壁提供护盾。它使用三件活体裂隙部件，加上能减少受到伤害的赤红壁垒鞋子。代价是塞弗伦必须一直贴身战斗，并失去整套效果。', '带着旋转的剑走进敌群，需要生命或护盾时切换到镰刀。'],
       reliquia: ['两界之间', '这里只使用两界之拳，搭配三件活体裂隙部件和赤红壁垒的鞋子。对塞弗伦来说，圣物的其他部件并不比它们更好。在模拟中，它比推荐配装多走了约 2 阶，与不需要圣物的“冰之收获”几乎相同。', '在敌群中间让冰剑旋转，再切换到两界之拳：它的技能会让塞弗伦出现在敌人身后，并命中周围的敌人。两界之拳掉落之前，先使用其他配装。']
     }
@@ -118,7 +118,7 @@ function heroi(l, h, abre) { return '\n\n== ' + P[l].paginas[h].t + ' == ' + h +
 P.pt.paginas.recomendadas = { t: 'Builds recomendadas', s: 'Quatro para cada herói, com o motivo de cada escolha', ficha: [['Por herói', '4'], ['Níveis', '10 e 30'], ['Contas', '[[builds|Criador de builds]]']], x: `
 Estas são as builds que a wiki sugere para cada herói. Para escolher, testamos as duplas de armas e as peças em lutas simuladas com os números do jogo, contando as [[reacoes|reações]], as habilidades e o [[conjuntos#dono|efeito do conjunto inteiro]]. As recomendadas usam o conjunto do próprio herói sempre que ele é a melhor escolha ou fica perto dela, e o texto diz quando não é.
 
-As peças de **Para começar** caem em qualquer Fenda até o degrau 6, e as armas já vêm na mochila de um jogo novo. Só as builds de **Com a relíquia** dependem do [[dificil#reliquias|modo difícil]].
+As peças de **Para começar** caem em qualquer Fenda até o degrau 6. Um jogo novo já traz as armas dessas builds, mas as [[armas#conseguir|iniciais]] ficam sempre no nível 1: troque cada uma pela primeira igual que cair, e suba essa. Só as builds de **Com a relíquia** dependem do [[dificil#reliquias|modo difícil]].
 
 Vista a build no herói pela mochila. O mesmo item pode servir a mais de um herói, se cada um já [[equipamentos#limite|alcança o nível dele]], e [[equipamentos#uso|bloquear]] as peças da build evita desmontá-las sem querer.
 
@@ -132,8 +132,23 @@ heroi('pt', 'maga', '[[maga|Lumira]] tem a menor vida e a menor espera entre as 
 Nas builds desta página, os itens estão no nível do herói. O [[equipamentos#limite|limite de nível]] deixa ir até 10 acima: um herói de nível 30 usa itens até o 40.
 * Levar tudo ao limite dá de 13% a 23% mais dano e de 12% a 23% mais resistência, conforme a build. Para ver a sua, abra no criador e toque em **Pôr todos no limite**.
 * Se for subir uma coisa por vez, comece pela arma que fecha a reação. O golpe e o efeito partem do nível dela.
-* **Fundir tudo** não mexe no que está em uso. Suba cada item da build pelo botão **Fundir** da ficha dele. Veja [[equipamentos#fusao|Fusão]].
+* **Fundir tudo** não mexe no que está em uso. Suba cada item da build pela ficha dele: com o botão **Fundir**, se houver outro igual, ou [[equipamentos#materiais|com materiais]].
 * Refizemos as contas com os itens no limite, e as escolhas continuam valendo.
+
+== Onde gastar os materiais == gastar
+Armas gastam fragmentos, e peças gastam pedra, cristal e essência. Um gasto não atrapalha o outro, então dá para subir os dois lados ao mesmo tempo. As contas abaixo são destas 16 builds, com 10 níveis a mais em um item de cada vez.
+! Item | O que 10 níveis dão
+| Arma | De 13% a 17% mais dano com ela na mão
+| Capacete | De 6% a 11% mais resistência
+| Armadura | De 4% a 12% mais resistência
+| Amuleto | De 1% a 3% mais dano
+| Botas | No máximo 2% mais resistência, além da velocidade
+
+* **Nas peças:** suba primeiro o capacete e a armadura, e deixe as botas para o fim.
+* **Nas armas:** suba primeiro a que fecha a reação. Fragmentos de um elemento não servem para outro, então a segunda arma não disputa com ela.
+* **Quanto custa no nível 10:** do 10 ao 20, uma arma rara pede uns 120 fragmentos de nível 10, e uma peça rara, 160 pontos.
+* **Quanto custa no nível 30:** do 30 ao 40, uma arma épica pede uns 180 fragmentos de nível 30, e uma peça épica, 292 pontos.
+* **Falta uma peça do conjunto?** Guarde 240 pontos para uma [[dificil#encomenda|encomenda]]. O efeito do conjunto inteiro só vale com as 4.
 
 == O que os números não mostram == limites
 * As lutas simuladas usaram itens no nível do herói e são de antes do limite de nível.
@@ -145,7 +160,7 @@ Nas builds desta página, os itens estão no nível do herói. O [[equipamentos#
 P.en.paginas.recomendadas = { t: 'Recommended builds', s: 'Four for each hero, with the reason behind every choice', ficha: [['Per hero', '4'], ['Levels', '10 and 30'], ['Math', '[[builds|Build planner]]']], x: `
 These are the builds the wiki suggests for each hero. To choose them, we tried weapon pairs and gear in simulated fights that use the game’s numbers, counting [[reacoes|reactions]], abilities, and the [[conjuntos#dono|whole-set effect]]. The recommended ones use the hero’s own set whenever it is the best choice or close to it, and the text says so when it isn’t.
 
-The gear in **Getting started** drops in any Rift up to step 6, and the weapons are already in your bag in a new game. Only the **With the relic** builds depend on [[dificil#reliquias|hard mode]].
+The gear in **Getting started** drops in any Rift up to step 6. A new game already includes the weapons for these builds, but [[armas#conseguir|starting weapons]] always stay at level 1: replace each one with the first match that drops, and level that one up. Only the **With the relic** builds depend on [[dificil#reliquias|hard mode]].
 
 Put the build on your hero from the bag. The same item can serve more than one hero, as long as each one [[equipamentos#limite|can use its level]], and [[equipamentos#uso|locking]] the pieces of a build keeps you from dismantling them by accident.
 
@@ -159,8 +174,23 @@ heroi('en', 'maga', '[[maga|Lumira]] has the least health and the shortest wait 
 In the builds on this page, items are at the hero’s level. The [[equipamentos#limite|level limit]] lets you go up to 10 above that: a level 30 hero can use items up to level 40.
 * Taking everything to the limit gives 13% to 23% more damage and 12% to 23% more toughness, depending on the build. To see yours, open it in the planner and tap **Set all to the limit**.
 * If you raise one thing at a time, start with the weapon that completes the reaction. The hit and the effect both use its level.
-* **Fundir tudo** (fuse all) leaves alone what is in use. Raise each item of the build with the **Fundir** button on its card. See [[equipamentos#fusao|Fusion]].
+* **Fundir tudo** (fuse all) leaves alone what is in use. Raise each item of the build from its card: with the **Fundir** button if you have a match, or [[equipamentos#materiais|with materials]].
 * We ran the math again with items at the limit, and the picks still hold.
+
+== Where to spend materials == gastar
+Weapons use fragments, while gear uses stones, crystals, and essences. One never takes from the other, so you can level both sides at the same time. The numbers below come from these 16 builds, with 10 more levels on one item at a time.
+! Item | What 10 levels give
+| Weapon | 13% to 17% more damage while it is in hand
+| Helmet | 6% to 11% more toughness
+| Armor | 4% to 12% more toughness
+| Amulet | 1% to 3% more damage
+| Boots | At most 2% more toughness, plus the speed
+
+* **For gear:** raise the helmet and armor first, and leave the boots for last.
+* **For weapons:** raise the one that completes the reaction first. Fragments of one element don’t work for another, so the second weapon doesn’t compete with it.
+* **What it costs at level 10:** from 10 to 20, a rare weapon takes about 120 level 10 fragments, and a rare piece takes 160 points.
+* **What it costs at level 30:** from 30 to 40, an epic weapon takes about 180 level 30 fragments, and an epic piece takes 292 points.
+* **Missing a piece of the set?** Save 240 points for an [[dificil#encomenda|order]]. The whole-set effect only works with all 4.
 
 == What the numbers don’t show == limites
 * The simulated fights used items at the hero’s level and were run before the level limit existed.
@@ -172,7 +202,7 @@ In the builds on this page, items are at the hero’s level. The [[equipamentos#
 P.zh.paginas.recomendadas = { t: '推荐配装', s: '每位英雄四套，并说明选择理由', ficha: [['每位英雄', '4 套'], ['等级', '10 级和 30 级'], ['计算', '[[builds|配装模拟器]]']], x: `
 这里是本维基为每位英雄推荐的配装。我们用游戏的数值进行模拟战斗，比较各种武器组合和装备，并计入[[reacoes|元素反应]]、英雄技能和[[conjuntos#dono|整套效果]]。只要英雄自己的套装是最佳选择或与之接近，推荐配装就会使用它；如果不是，文中会说明。
 
-**新手起步**的装备在任意裂隙第 6 阶以前就能获得，武器在新游戏的背包里已经有了。只有**圣物配装**需要[[dificil#reliquias|困难模式]]的掉落。
+**新手起步**的装备在任意裂隙第 6 阶以前就能获得，新游戏一开始就有这些配装的武器，但[[armas#conseguir|初始武器]]始终为 1 级：掉落同款后请逐一替换，并提升新的那把。只有**圣物配装**需要[[dificil#reliquias|困难模式]]的掉落。
 
 请在背包里为英雄换上整套配装。只要每位英雄都[[equipamentos#limite|达到使用等级]]，同一件物品就可以给多位英雄使用，而[[equipamentos#uso|锁定]]配装中的部件可以避免误拆。
 
@@ -186,8 +216,23 @@ heroi('zh', 'maga', '[[maga|露米拉]]的生命值最低，武器技能的冷�
 本页配装中的物品都与英雄同级。[[equipamentos#limite|等级限制]]允许物品最多高出 10 级：30 级英雄可以使用最高 40 级的物品。
 * 把所有物品升到上限，伤害会提高 13% 至 23%，生存能力提高 12% 至 23%，具体取决于配装。想看自己的数值，请在模拟器中打开配装，并点击**全部设为上限**。
 * 如果一次只能提升一件，请先提升完成反应的那把武器，因为攻击和反应效果都按它的等级计算。
-* **Fundir tudo**（全部融合）不会动用正在使用的物品。请在每件物品的详情中用 **Fundir** 按钮逐一提升，详见[[equipamentos#fusao|融合]]。
+* **Fundir tudo**（全部融合）不会动用正在使用的物品。请在每件物品的详情中逐一提升：有同款时用 **Fundir** 按钮，否则[[equipamentos#materiais|用材料升级]]。
 * 我们用达到上限的物品重新计算过，这些选择依然适用。
+
+== 材料该用在哪里 == gastar
+武器消耗晶屑，装备消耗石头、水晶和精华，两者互不影响，可以同时提升。以下数字来自本页的 16 套配装，每次只把一件物品提升 10 级。
+! 物品 | 提升 10 级的效果
+| 武器 | 手持时伤害提高 13% 至 17%
+| 头盔 | 生存能力提高 6% 至 11%
+| 护甲 | 生存能力提高 4% 至 12%
+| 护符 | 伤害提高 1% 至 3%
+| 靴子 | 生存能力最多提高 2%，另外提高速度
+
+* **装备：**先提升头盔和护甲，靴子留到最后。
+* **武器：**先提升完成反应的那一把。一种元素的晶屑不能用于其他元素，所以第二把武器不会与它争夺材料。
+* **10 级时的花费：**从 10 级升到 20 级，稀有武器约需 120 个 10 级晶屑，稀有装备需要 160 点。
+* **30 级时的花费：**从 30 级升到 40 级，史诗武器约需 180 个 30 级晶屑，史诗装备需要 292 点。
+* **还缺套装部件？**请留出 240 点用于[[dificil#encomenda|订制]]。整套效果只有穿齐 4 件才会生效。
 
 == 数值没有体现的部分 == limites
 * 模拟战斗使用与英雄同级的物品，并且是在等级限制出现之前进行的。

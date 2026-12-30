@@ -5,7 +5,7 @@ t.ui.cats.jogo = 'The game'; t.ui.cats.arsenal = 'Arsenal'; t.ui.cats.combate = 
 t.ui.itens = 'Weapons, gear, and skills';
 t.ui.j = {
   tipo: 'Type', dano: 'Damage', ritmo: 'Hits per second', ritmo_c: 'Hits/s', alcance_c: 'Reach', alcance: 'Reach', critico: 'Crit', andar: 'Movement', normal: 'normal', luta: 'Range', longe: 'Ranged', perto: 'Melee',
-  favorita_de: 'Favored by', inicial: 'Starting weapon', conjuntos: 'Sets', ate: 'to', encontro: 'Pair', reacao: 'Reaction', peca: 'Piece', da: 'Gives', n1: 'Level 1 common', n50: 'Level 50 legendary', atualizacao: ' (update %)', degrau: 'Step', enche: 'Hits to mark', heroi: 'Hero',
+  favorita_de: 'Favored by', inicial: 'Starting weapon', conjuntos: 'Sets', ate: 'to', encontro: 'Pair', reacao: 'Reaction', peca: 'Piece', da: 'Gives', n1: 'Level 1 common', n50: 'Level 50 legendary', atualizacao: ' (update %)', degrau: 'Step', enche: 'Hits to mark', heroi: 'Hero', nivel_item: 'Item level',
   r_efeito: 'Damage to each enemy: % of the skill of the weapon that completed the pair.', r_conj: 'Set: %', r_golpes: 'Hits', r_armas: 'Weapons', inteiro: 'With all 4 pieces, on %:', inteiroT: 'the reaction gets % stronger.',
   eco: 'Echo', eco_faz: 'What changes', eco_pontos: 'Points', objetivo: 'Goal', premio: 'Fragments', segredo: '(secret)', e_peca: '+ 1 epic piece',
   peca_da: { Capacete: 'Health', Armadura: 'Less damage taken', Botas: 'Move speed', Amuleto: 'Critical chance' },
@@ -49,10 +49,12 @@ Everything below multiplies the type’s damage:
 Each hit lands somewhere between 92% and 108% of that value. A critical hit deals one and a half times as much. To run the math with your own gear, use the [[builds|build planner]].
 
 == How to get them == conseguir
-* **From the start:** in a new game, your bag already holds 10 level 1 weapons, one of each type. The first time you play a hero, they enter the Rift with [[reacoes#comeco|two that already react]].
+* **From the start:** in a new game, your bag already holds 10 weapons, one of each type. The first time you play a hero, they enter the Rift with [[reacoes#comeco|two that already react]].
+* **Starting weapons never change:** those 10 carry a padlock and always stay at level 1. They can’t be leveled up, fused, or dismantled, so no hero is ever left without a weapon. For a stronger one, level up a matching weapon you find. If you started before update 13, yours don’t follow this rule.
 * **Bosses:** every Rift boss drops at least one, and two from step 10 on. Its level follows your hero’s level and the step.
 * **Fragments:** 3 of the same element and level become a weapon of that level. The type is random, and the weapon goes to your bag.
 * **Fusion:** two weapons with the same type, element, and set become one. It keeps the higher level plus one, and the better rarity. No fusion goes past the [[equipamentos#limite|level limit]].
+* **Materials:** fragments of the same element also raise a weapon’s level, with no need for a duplicate. See [[equipamentos#materiais|Leveling with materials]].
 * **Relics:** 4 weapons only drop from bosses in [[dificil|hard mode]]. See [[conjuntos#reliquias|Sets]].
 * **Dismantling:** a spare weapon turns into fragments of its element and level: 1, or 2 if it is epic or legendary. You always keep at least two different weapons.
 
@@ -143,7 +145,7 @@ Each hero can use weapons and gear up to **10 levels above their own**. At level
 | Gold band, “vale 40” | It was already equipped before the limit existed. It stays in place but counts as level 40.
 
 * An item with the gold band counts in full again once the hero reaches the level it asks for. If you take it off before that, you can only put it back once they get there, and the Rift screen asks for a second tap to confirm.
-* Drops come at the hero’s level, plus 1 for every 2 steps. In the 15 steps of a Rift, everything can be used right away. From step 23 on, in Endless or in [[dificil|hard mode]], something above the limit may drop: keep it until your hero gets there.
+* Drops come at the hero’s level, plus 1 for every 2 steps. In the 15 steps of a Rift, everything can be used right away. From step 23 of [[dificil|hard mode]] on, something above the limit may drop: keep it until your hero gets there.
 * A new hero is never left without weapons. If yours are above their limit, the game hands over [[reacoes#comeco|the starting pair]] at level 1.
 
 == Fusion == fusao
@@ -153,6 +155,24 @@ The **Fundir** (fuse) tab in the bag lists the possible pairs. One disappears, a
 * **One at a time:** to raise something you are using, tap it and use the **Fundir** button.
 * **Fusão parada (fusion on hold):** this note appears when there is a pair but the result would go past the limit. It says which hero’s limit it is.
 * An item that has reached the limit, or level 50, no longer blocks the fusion of its lower-level twins.
+* The [[armas#conseguir|starting weapons]] of a new game can’t be fused. For your first fusion, find two matching weapons.
+
+== Leveling with materials == materiais
+You can raise the level of any weapon or piece of gear by spending materials, with no need for a duplicate. Tap the item in your bag: its card shows the cost of the next level and the highest level your materials can pay for.
+* The [[equipamentos#limite|limit]] is the same as for fusion: up to 10 levels above the hero, and never past 50.
+* Only the level changes. Rarity stays the same.
+* It works on items in use, and on [[conjuntos#reliquias|relics]] too.
+* The game spends the materials worth the least first.
+
+=== Weapons ===
+They use fragments of their own element. Each fragment is worth its level: 2 at level 10 pay the same as 1 at level 20. The table shows how many fragments of the weapon’s level the next level costs.
+$ custo arma
+
+=== Gear ===
+It uses points: a stone or a crystal is worth 1, and an essence is worth 3. You can mix them. The table shows how many points the next level costs.
+$ custo peca
+
+Dismantling gives back far less than leveling costs, so keep anything another hero might still use.
 
 == In use and locked == uso
 Each hero has their own weapons, 2 at a time, and 4 pieces of gear, and they are the same at camp and in the Rift.
@@ -160,7 +180,7 @@ Each hero has their own weapons, 2 at a time, and 4 pieces of gear, and they are
 * **Switching heroes:** tap the hero’s name at the top of the bag and pick another one from the list.
 * **Sharing:** the same item can serve more than one hero, since only one plays at a time. Each hero only uses items up to their own [[equipamentos#limite|limit]], so a strong piece waits for the lower-level heroes.
 * **In use:** the face in the corner of an item shows who has it equipped. While someone is using it, it can’t be dismantled or used up in a fusion.
-* **Locking:** the lock button on an item’s card puts a padlock on it. The effect is the same, until you unlock it.
+* **Locking:** the lock button on an item’s card puts a padlock on it. The effect is the same, until you unlock it. The padlock on [[armas#conseguir|starting weapons]] can’t be removed.
 * **Comparar (compare):** on the card of a stored item, this button puts its numbers next to the one in use, with the better one in green. For weapons, you choose which of the two to compare with. You can swap right there.
 * **Tap and hold:** shows the item’s name, level, and rarity, in the bag and when picking weapons for a Rift.
 ` },
@@ -179,6 +199,7 @@ conjuntos: { t: 'Sets', s: 'Gear and weapons with attributes of their own, from 
 * In return it carries one or two attributes, which grow 1.2% per level and 15% per rarity tier.
 * A weapon’s attributes only count while it is in your hand. Those on gear always count.
 * The chance that an item belongs to the Rift’s own set is 32% at step 1 and rises to 60% at step 15. Of the remaining gear, half comes from a common set, up to step 11.
+* Missing a piece of the Rift set? In hard mode you can place an [[dificil#encomenda|order]] and choose its slot.
 
 == In the owner’s hands == dono
 * Rift sets and relics have an owner. With that hero, attributes are worth 35% more and the weapon hits 15% harder.
@@ -190,6 +211,7 @@ conjuntos: { t: 'Sets', s: 'Gear and weapons with attributes of their own, from 
 * They have no effect for wearing all four. You can use one piece, two, or all of them.
 * They only drop in [[dificil|hard mode]], in the owner’s Rift: a 10% chance from the first boss of the climb, plus 5% for each boss in a row, up to 30%.
 * They are always epic or legendary. The game hands out the missing ones first, so duplicates only show up once the set is complete.
+* An [[dificil#encomenda|order]] has a 5% chance of coming as a relic, in the slot you chose.
 
 In the lists below, the two numbers on each attribute are for a level 1 common piece and a level 50 legendary. For sets with an owner, they already count that hero’s bonus.
 
@@ -326,7 +348,7 @@ $ centelhas corpo
 == Rhythm family == ritmo
 $ centelhas ritmo
 ` },
-versoes: { t: 'Version history', s: 'What came with each version, newest first', ficha: [['Current version', '1.15'], ['Online update', '9'], ['This wiki follows', '1.15 with update 9']], x: `
+versoes: { t: 'Version history', s: 'What came with each version, newest first', ficha: [['Current version', '1.15'], ['Online update', '13'], ['This wiki follows', '1.15 with update 13']], x: `
 These are the changes to **Endless Chase** that affect what this wiki explains. The game shows the full list under the **Histórico** (history) button, near the version on the title screen.
 
 == How the game updates itself == atualizar
@@ -334,6 +356,17 @@ These are the changes to **Endless Chase** that affect what this wiki explains. 
 * The update takes effect once you close the game and open it again.
 * Without internet, the game opens as usual. If an update makes it crash, the update is undone automatically.
 * The corner of the title screen shows the version and the number of the installed update.
+
+== 1.15, updates 12 and 13 == quinzetreze
+* The normal climb now ends at step 15. The bag goes straight to your inventory, and the game asks whether you want to [[subida#quinze|start hard mode]] or go back.
+* Endless in normal mode is gone. Your old record is kept, and if you had stopped in the middle of one, you get the whole bag.
+* One of the secret [[objetivos|goals]] belonged to Endless and moved to hard mode. If you had already completed it, it stays completed.
+* In new games, the [[armas#conseguir|starting weapons]] always stay at level 1 and never leave your bag.
+
+== 1.15, updates 10 and 11 == quinzeonze
+* Weapons and gear can be leveled up [[equipamentos#materiais|with materials]], with no need for duplicates.
+* [[dificil#encomenda|Orders]] in hard mode: choose a piece, pay with materials, and pass a trial that goes against your habits.
+* The invisible barrier around holes is half as wide. When you walk straight into an edge or a rock, the hero slides to the side instead of getting stuck.
 
 == 1.15, updates 8 and 9 == quinzenove
 * Each hero can use weapons and gear up to 10 levels above their own. See [[equipamentos#limite|Level limit]].

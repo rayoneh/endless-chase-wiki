@@ -750,7 +750,7 @@ There are twelve known families. Some have variants found only in certain Rifts,
 Bosses are inhabitants who managed to keep a piece of the Heart. For them, letting go of it means disappearing. Each one guards a step, and the last belongs to the [[fugitivo|Fugitive]]. Full lists are on each Rift’s page: [[clareira]], [[floresta]], [[arcana]], and [[astral]].
 
 === Why they come back ===
-Endless Mode begins after step 15. There, bosses return with a number in their names, such as King Cube II. They are the same inhabitants in older loops of the Rift, holding the strength of every shard broken there. Those that turn up in the middle of other fights have lost their piece and want it back.
+From step 16 on, in [[dificil|hard mode]], bosses return with a number in their names, such as King Cube II. They are the same inhabitants in older loops of the Rift, holding the strength of every shard broken there. Those that turn up in the middle of other fights have lost their piece and want it back.
 ` },
 sobre: { t: 'About this wiki', s: 'Where the information comes from and how it’s written',
 ficha: [['Languages', 'Portuguese, English, and Simplified Chinese'], ['Subject', 'Endless Chase']],
@@ -760,7 +760,7 @@ This is the wiki for **Endless Chase**. It covers the story, with the world of [
 == Sources ==
 Everything here is drawn from the game’s own text and the story written for it. The game is in Brazilian Portuguese, so the quotes in this version are translations. When something has not been explained, the page says so.
 
-The Rift, weapon, reaction, and skill pages follow version 1.15 with update 9. The [[versoes|version history]] shows what changed in each one. Numbers are read from the game’s files and may change whenever the balance does. The images of the layers are composites made with the game’s art, not screenshots.
+The Rift, weapon, reaction, and skill pages follow version 1.15 with update 13. The [[versoes|version history]] shows what changed in each one. Numbers are read from the game’s files and may change whenever the balance does. The images of the layers are composites made with the game’s art, not screenshots.
 
 == Spoilers ==
 Passages about events after the turning point stay closed until you tap them. To open them all at once, turn on “Show spoilers” in the menu. Pages devoted entirely to those events carry a notice at the top.

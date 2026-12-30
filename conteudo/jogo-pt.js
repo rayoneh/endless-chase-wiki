@@ -36,12 +36,12 @@ $ duplas
 * O guia de reações fica na pausa, dentro da Fenda, e marca as que você já descobriu.
 * O tutorial também ensina a reagir. Para ver de novo, abra a pausa dentro da Fenda e toque em **Rever tutorial**.
 ` },
-subida: { t: 'A subida', s: 'Do primeiro degrau até voltar para a fogueira', ficha: [['Degraus', '15, e depois o Sem Fim'], ['Em cada um', '3 salas e um chefe'], ['O que você acha', 'Fica em risco até voltar']], x: `
+subida: { t: 'A subida', s: 'Do primeiro degrau até voltar para a fogueira', ficha: [['Degraus', '15'], ['Em cada um', '3 salas e um chefe'], ['O que você acha', 'Fica em risco até voltar']], x: `
 Uma **subida** é uma partida: começa na entrada da [[fendas|Fenda]] e acaba quando o herói volta ou cai. O que muda de uma para outra são as salas, as [[centelhas|centelhas]] e até onde você resolve ir.
 
 == A bolsa == bolsa
 Tudo o que aparece na subida vai para a **bolsa**: materiais, armas e peças. Nada dela pode ser usado antes de chegar ao [[acampamento|acampamento]].
-* **Depois de cada chefe**, você escolhe: voltar com tudo ou continuar com a bolsa em risco.
+* **Depois de cada chefe**, você escolhe: voltar com tudo ou continuar com a bolsa em risco. No degrau 15, ela vai direto para a mochila.
 * **Se cair**, perde todos os materiais e metade da experiência da subida, e escolhe 1 em cada 5 itens para salvar. Sempre dá para salvar pelo menos 1.
 * **Encerrar no meio** de um degrau conta como cair.
 * O que já era seu está sempre seguro, e ninguém perde nível.
@@ -51,7 +51,12 @@ No [[dificil|modo difícil]] a queda custa mais.
 == Por onde começar == degrau
 Dá para começar no degrau 1 ou em qualquer um que você já venceu naquela Fenda. Quem começa mais alto escolhe antes as [[centelhas|centelhas]] dos degraus que pulou. Repetir um degrau já vencido com aquele herói dá metade da experiência.
 
-Depois do degrau 15 começa o Sem Fim, em que os degraus não param.
+== Depois do degrau 15 == quinze
+A subida normal acaba no degrau 15. A bolsa vai para a mochila na hora, e só então o jogo pergunta o que fazer:
+* **Iniciar o modo difícil:** abre a entrada do [[dificil|modo difícil]] daquela Fenda, para escolher as armas.
+* **Voltar ao acampamento:** encerra a subida.
+
+O que você ganhou já está seguro nas duas escolhas.
 
 == A distância do Fugitivo == distancia
 A tela mostra quantos metros faltam para o [[fugitivo|Fugitivo]]. São 360 no começo do degrau 1, e 18 a menos para cada degrau que você pulou.
@@ -77,8 +82,8 @@ Ele luta do seu jeito, com o que o jogo já [[jogar#aprende|aprendeu]] daquele h
 == Parar e continuar == continuar
 Se o jogo fechar no meio de uma subida, ela fica guardada. No acampamento aparece o botão **Continuar a subida**, que leva de volta ao ponto em que você parou.
 ` },
-dificil: { t: 'Modo difícil', s: 'Sem fim, na medida da sua força, e o único lugar das relíquias', ficha: [['Abre', 'Ao vencer o degrau 15 da Fenda'], ['Começa', 'Sempre no degrau 1'], ['Termina', 'Não tem fim'], ['Só aqui', '[[conjuntos#reliquias|Relíquias]] e Ecos']], x: `
-O **modo difícil** é outra versão de cada [[fendas|Fenda]], com um botão próprio na entrada. Abre em uma Fenda quando você vence o degrau 15 dela.
+dificil: { t: 'Modo difícil', s: 'Sem fim, na medida da sua força, e o único lugar das relíquias', ficha: [['Abre', 'Ao vencer o degrau 15 da Fenda'], ['Começa', 'Sempre no degrau 1'], ['Termina', 'Não tem fim'], ['Só aqui', '[[conjuntos#reliquias|Relíquias]], Ecos e encomendas']], x: `
+O **modo difícil** é outra versão de cada [[fendas|Fenda]], com um botão próprio na entrada. Abre em uma Fenda quando você vence o degrau 15 dela, e dá para [[subida#quinze|entrar logo em seguida]].
 
 == O que muda == muda
 * A subida começa sempre no degrau 1, sem centelhas de presente, e não tem fim.
@@ -106,6 +111,29 @@ As [[conjuntos#reliquias|relíquias]] só caem aqui, dos chefes da Fenda do dono
 * O primeiro chefe da subida tem 10% de chance. Cada chefe seguido soma 5%, até 30%.
 * Vêm sempre épicas ou lendárias, e primeiro as que ainda faltam.
 * Voltar para o acampamento faz a chance recomeçar em 10%.
+
+== Encomenda == encomenda
+Na **Encomenda** você escolhe qual peça quer: capacete, armadura, botas ou amuleto. O botão fica na entrada do modo difícil, ao lado dos Ecos.
+* **Pague:** custa 240 pontos. Pedra e cristal valem 1, e essência vale 3.
+* **Cumpra a prova:** ela acontece em um chefe do degrau 5 em diante e pede o contrário do seu costume. Vença o chefe com a prova cumprida, sem usar o automático na luta.
+* **Receba:** a peça vem com certeza no lugar escolhido. Tem 95% de chance de ser do conjunto da Fenda e 5% de ser da [[conjuntos#reliquias|relíquia]]. O nível e a raridade são os de um prêmio daquele degrau.
+
+Se a prova falhar, dá para tentar de novo no próximo chefe. Se você cair ou voltar antes de cumprir, a encomenda continua paga para a próxima subida. A peça entregue vai para a bolsa e corre risco como o resto. Cada Fenda guarda uma encomenda, e só uma é entregue por subida.
+
+=== As provas ===
+O jogo sorteia uma entre os costumes que já [[jogar#aprende|aprendeu]] daquele herói. Outro herói tem outra prova.
+! O seu costume | A prova
+| Uma reação favorita | Causar 3 reações, sem nenhuma da favorita
+| Lutar de longe | Dar pelo menos metade dos golpes com arma de perto
+| Lutar de perto | Dar pelo menos metade dos golpes com arma de longe
+| Esquivar sempre para um lado | Esquivar 5 vezes para outros lados, e no máximo 2 para o de sempre
+| Esquivar no último instante | Esquivar de 3 golpes assim que o aviso aparecer
+| Esquivar antes disso | Esquivar de 3 golpes no último instante
+| Trocar pouco de arma | Trocar 8 vezes, batendo com cada uma
+| Trocar muito, ou para reagir | Trocar no máximo 3 vezes
+| O jogo ainda não sabe | Causar 4 reações
+
+A tela da encomenda mostra a prova antes de você pagar e avisa quando as armas escolhidas não servem para ela. Na luta, a contagem fica embaixo da vida do chefe.
 
 == Ecos == ecos
 Os **Ecos** são regras extras que você liga na entrada do modo difícil, para a subida inteira. Cada ponto dá 5% mais materiais. Eles não mudam a raridade nem a chance de relíquia.

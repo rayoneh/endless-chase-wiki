@@ -5,7 +5,7 @@ t.ui.cats.jogo = 'O jogo'; t.ui.cats.arsenal = 'Arsenal'; t.ui.cats.combate = 'H
 t.ui.itens = 'Armas, peças e habilidades';
 t.ui.j = {
   tipo: 'Tipo', dano: 'Dano', ritmo: 'Golpes por segundo', ritmo_c: 'Golpes/s', alcance_c: 'Alcance', alcance: 'Alcance', critico: 'Crítico', andar: 'Andar', normal: 'normal', luta: 'Luta', longe: 'De longe', perto: 'De perto',
-  favorita_de: 'Favorita de', inicial: 'Arma inicial', conjuntos: 'Conjuntos', ate: 'até', encontro: 'Encontro', reacao: 'Reação', peca: 'Peça', da: 'Dá', n1: 'Nível 1 comum', n50: 'Nível 50 lendária', atualizacao: ' (atualização %)', degrau: 'Degrau', enche: 'Golpes para marcar', heroi: 'Herói',
+  favorita_de: 'Favorita de', inicial: 'Arma inicial', conjuntos: 'Conjuntos', ate: 'até', encontro: 'Encontro', reacao: 'Reação', peca: 'Peça', da: 'Dá', n1: 'Nível 1 comum', n50: 'Nível 50 lendária', atualizacao: ' (atualização %)', degrau: 'Degrau', enche: 'Golpes para marcar', heroi: 'Herói', nivel_item: 'Nível do item',
   r_efeito: 'Dano em cada inimigo: % da skill de quem fechou a dupla.', r_conj: 'Conjunto: %', r_golpes: 'Golpes', r_armas: 'Armas', inteiro: 'Com as 4 peças, em %:', inteiroT: 'a reação fica % mais forte.',
   eco: 'Eco', eco_faz: 'O que muda', eco_pontos: 'Pontos', objetivo: 'Objetivo', premio: 'Fragmentos', segredo: '(segredo)', e_peca: '+ 1 peça épica',
   peca_da: { Capacete: 'Vida', Armadura: 'Menos dano sofrido', Botas: 'Velocidade', Amuleto: 'Chance de crítico' },
@@ -49,10 +49,12 @@ Tudo abaixo multiplica o dano do tipo:
 Cada golpe varia entre 92% e 108% desse valor. Um crítico dá uma vez e meia. Para ver a conta com o seu equipamento, use o [[builds|criador de builds]].
 
 == Como conseguir == conseguir
-* **De início:** a mochila de um jogo novo já traz 10 armas de nível 1, uma de cada tipo. Na primeira vez de cada herói, ele entra na Fenda com [[reacoes#comeco|duas que já reagem]].
+* **De início:** a mochila de um jogo novo já traz 10 armas, uma de cada tipo. Na primeira vez de cada herói, ele entra na Fenda com [[reacoes#comeco|duas que já reagem]].
+* **As iniciais não mudam:** essas 10 têm um cadeado e ficam sempre no nível 1. Não sobem, não fundem e não são desmontadas, então nenhum herói fica sem arma. Para uma mais forte, suba outra igual que você achar. Quem começou antes da atualização 13 tem as suas sem essa regra.
 * **Chefes:** todo chefe de Fenda deixa pelo menos uma, e do degrau 10 em diante são duas. O nível acompanha o do herói e o do degrau.
 * **Fragmentos:** 3 do mesmo elemento e nível viram uma arma daquele nível. O tipo é sorteado, e ela vai para a mochila.
 * **Fusão:** duas do mesmo tipo, elemento e conjunto viram uma. Fica o maior nível das duas, mais um, e a melhor raridade. Nenhuma fusão passa do [[equipamentos#limite|limite de nível]].
+* **Materiais:** fragmentos do mesmo elemento também sobem o nível de uma arma, sem precisar de outra igual. Veja [[equipamentos#materiais|Subir com materiais]].
 * **Relíquias:** 4 armas só caem de chefes do [[dificil|modo difícil]]. Veja [[conjuntos#reliquias|Conjuntos]].
 * **Desmontar:** uma arma que sobra vira fragmentos do elemento e nível dela: 1, ou 2 se for épica ou lendária. Você sempre fica com pelo menos duas armas diferentes.
 
@@ -143,7 +145,7 @@ Cada herói usa armas e peças até **10 níveis acima do dele**. No nível 1, a
 | Faixa dourada, “vale 40” | Já estava em uso antes de o limite existir. Continua no lugar, mas conta como nível 40.
 
 * O item da faixa dourada volta a valer inteiro quando o herói alcança o nível dele. Se você tirar antes disso, só dá para pôr de volta quando ele chegar lá, e a tela da Fenda pede um segundo toque para confirmar.
-* O nível do que cai é o do herói, mais 1 a cada 2 degraus. Nos 15 degraus de uma Fenda, tudo serve na hora. A partir do degrau 23, no Sem Fim ou no [[dificil|modo difícil]], pode cair algo acima do limite: guarde até o herói chegar lá.
+* O nível do que cai é o do herói, mais 1 a cada 2 degraus. Nos 15 degraus de uma Fenda, tudo serve na hora. A partir do degrau 23 do [[dificil|modo difícil]], pode cair algo acima do limite: guarde até o herói chegar lá.
 * Um herói novo nunca fica sem armas. Se as suas passam do limite dele, o jogo dá [[reacoes#comeco|a dupla inicial]] no nível 1.
 
 == Fusão == fusao
@@ -153,6 +155,24 @@ A aba **Fundir** da mochila mostra os pares possíveis. Uma some, e a outra sobe
 * **Uma por vez:** para subir algo que está em uso, toque nele e use o botão **Fundir**.
 * **Fusão parada:** o aviso aparece quando há um par, mas o resultado passaria do limite. Ele diz de qual herói é o limite.
 * Um item que já chegou ao limite, ou ao nível 50, não atrapalha mais a fusão dos iguais menores.
+* As [[armas#conseguir|armas iniciais]] de um jogo novo não fundem. Para a primeira fusão, ache duas iguais.
+
+== Subir com materiais == materiais
+Dá para subir o nível de qualquer arma ou peça gastando materiais, sem precisar de outra igual. Toque no item na mochila: a ficha mostra o custo do próximo nível e o nível mais alto que os seus materiais pagam.
+* O [[equipamentos#limite|limite]] é o mesmo da fusão: até 10 níveis acima do herói, e no máximo 50.
+* Só o nível muda. A raridade continua a mesma.
+* Serve para itens em uso e também para [[conjuntos#reliquias|relíquias]].
+* O jogo gasta primeiro os materiais que valem menos.
+
+=== Armas ===
+Gastam fragmentos do elemento delas. Cada fragmento vale o próprio nível: 2 de nível 10 pagam o mesmo que 1 de nível 20. A tabela mostra quantos fragmentos do nível da arma custa o próximo nível.
+$ custo arma
+
+=== Peças ===
+Gastam pontos: pedra e cristal valem 1, e essência vale 3. Pode misturar. A tabela mostra quantos pontos custa o próximo nível.
+$ custo peca
+
+Desmontar rende bem menos do que subir custa, então guarde o que ainda pode servir a outro herói.
 
 == Em uso e bloqueio == uso
 Cada herói tem as próprias armas, 2 por vez, e 4 peças, e elas são as mesmas no acampamento e na Fenda.
@@ -160,7 +180,7 @@ Cada herói tem as próprias armas, 2 por vez, e 4 peças, e elas são as mesmas
 * **Trocar de herói:** toque no nome do herói no alto da mochila e escolha outro na lista.
 * **Dividir:** o mesmo item pode servir a mais de um herói, porque só um joga por vez. Cada um só usa até o próprio [[equipamentos#limite|limite]], então uma peça forte espera os heróis de nível mais baixo.
 * **Em uso:** o rosto no canto do item mostra quem está com ele. Enquanto alguém usa, ele não pode ser desmontado nem gasto em uma fusão.
-* **Bloquear:** o botão **Bloquear**, na ficha do item, põe um cadeado nele. O efeito é o mesmo, até você tocar em **Liberar**.
+* **Bloquear:** o botão **Bloquear**, na ficha do item, põe um cadeado nele. O efeito é o mesmo, até você tocar em **Liberar**. O cadeado das [[armas#conseguir|armas iniciais]] não sai.
 * **Comparar:** na ficha de um item guardado, põe os números dele ao lado do que está em uso, com o melhor em verde. Nas armas, você escolhe com qual das duas comparar. Dá para trocar dali mesmo.
 * **Tocar e segurar:** mostra o nome, o nível e a raridade do item, na mochila e na escolha de armas da Fenda.
 ` },
@@ -179,6 +199,7 @@ Os **conjuntos** são equipamentos que trazem atributos além do valor principal
 * Em troca, ela traz um ou dois atributos, que crescem 1,2% por nível e 15% por passo de raridade.
 * Os atributos de uma arma só valem enquanto ela está na mão. Os das peças valem sempre.
 * A chance de um item ser do conjunto da Fenda é de 32% no degrau 1 e chega a 60% no 15. Das peças restantes, metade vem de um conjunto comum, até o degrau 11.
+* Falta uma peça do conjunto da Fenda? No modo difícil dá para fazer uma [[dificil#encomenda|encomenda]] e escolher o lugar dela.
 
 == Na mão do dono == dono
 * Os conjuntos da Fenda e as relíquias têm um dono. Com ele, os atributos valem 35% mais, e a arma bate 15% mais.
@@ -190,6 +211,7 @@ Os **conjuntos** são equipamentos que trazem atributos além do valor principal
 * Não têm efeito por vestir as quatro. Dá para usar uma peça, duas ou todas.
 * Só caem no [[dificil|modo difícil]], na Fenda do dono: 10% de chance no primeiro chefe da subida, mais 5% a cada chefe seguido, até 30%.
 * Vêm sempre épicas ou lendárias. O jogo entrega primeiro as que faltam, então repetida só aparece com o conjunto completo.
+* Uma [[dificil#encomenda|encomenda]] tem 5% de chance de vir como relíquia, no lugar que você escolheu.
 
 Nas listas abaixo, os dois números de cada atributo são o da peça comum de nível 1 e o da lendária de nível 50. Nos conjuntos que têm dono, já com ele.
 
@@ -326,7 +348,7 @@ $ centelhas corpo
 == Família Ritmo == ritmo
 $ centelhas ritmo
 ` },
-versoes: { t: 'Novidades do jogo', s: 'O que entrou em cada versão, da mais nova para a mais antiga', ficha: [['Versão atual', '1.15'], ['Atualização pela internet', '9'], ['Esta wiki segue', '1.15, com a atualização 9']], x: `
+versoes: { t: 'Novidades do jogo', s: 'O que entrou em cada versão, da mais nova para a mais antiga', ficha: [['Versão atual', '1.15'], ['Atualização pela internet', '13'], ['Esta wiki segue', '1.15, com a atualização 13']], x: `
 Estas são as mudanças de **Endless Chase** que mexem com o que esta wiki explica. O jogo mostra a lista inteira no botão **Histórico**, perto da versão na tela inicial.
 
 == Como o jogo se atualiza == atualizar
@@ -334,6 +356,17 @@ Estas são as mudanças de **Endless Chase** que mexem com o que esta wiki expli
 * A novidade passa a valer quando você fecha o jogo e abre de novo.
 * Sem internet, ele abre normalmente. Se uma atualização travar o jogo, ela é desfeita sozinha.
 * O canto da tela inicial mostra a versão e o número da atualização instalada.
+
+== 1.15, atualizações 12 e 13 == quinzetreze
+* A subida normal agora acaba no degrau 15. A bolsa vai direto para a mochila, e o jogo pergunta se você quer [[subida#quinze|iniciar o modo difícil]] ou voltar.
+* O Sem Fim do modo normal acabou. O recorde antigo fica guardado, e quem parou no meio de um recebe a bolsa inteira.
+* Um dos [[objetivos|objetivos]] secretos era do Sem Fim e passou para o modo difícil. Quem já tinha cumprido continua com ele.
+* Em jogos novos, as [[armas#conseguir|armas iniciais]] ficam sempre no nível 1 e não saem da mochila.
+
+== 1.15, atualizações 10 e 11 == quinzeonze
+* Armas e peças sobem de nível [[equipamentos#materiais|com materiais]], sem precisar de repetidas.
+* [[dificil#encomenda|Encomenda]] no modo difícil: escolha a peça, pague com materiais e cumpra uma prova contra o seu costume.
+* A barreira invisível em volta dos buracos caiu pela metade. De frente para uma beirada ou pedra, o herói escorrega para o lado em vez de travar.
 
 == 1.15, atualizações 8 e 9 == quinzenove
 * Cada herói usa armas e peças até 10 níveis acima do dele. Veja [[equipamentos#limite|Limite de nível]].

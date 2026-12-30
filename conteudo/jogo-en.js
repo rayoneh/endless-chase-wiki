@@ -36,12 +36,12 @@ $ duplas
 * The reaction guide is in the pause menu, inside a Rift, and marks the ones you have discovered.
 * The tutorial also teaches you to react. To see it again, pause inside a Rift and tap **Rever tutorial** (replay tutorial).
 ` },
-subida: { t: 'The climb', s: 'From the first step back to the campfire', ficha: [['Steps', '15, then Endless'], ['In each one', '3 rooms and a boss'], ['What you find', 'Is at risk until you go back']], x: `
+subida: { t: 'The climb', s: 'From the first step back to the campfire', ficha: [['Steps', '15'], ['In each one', '3 rooms and a boss'], ['What you find', 'Is at risk until you go back']], x: `
 A **climb** is one run: it starts at the entrance of a [[fendas|Rift]] and ends when the hero goes back or falls. What changes each time is the rooms, the [[centelhas|embers]], and how far you decide to go.
 
 == The bag == bolsa
 Everything that turns up on a climb goes into the **bag**: materials, weapons, and gear. None of it can be used before you reach the [[acampamento|camp]].
-* **After each boss**, you choose: go back with everything, or keep going with the bag at risk.
+* **After each boss**, you choose: go back with everything, or keep going with the bag at risk. At step 15, it goes straight to your inventory.
 * **If you fall**, you lose all the materials and half of the climb’s experience, and pick 1 in every 5 items to save. You can always save at least 1.
 * **Quitting in the middle** of a step counts as falling.
 * What was already yours is always safe, and nobody loses a level.
@@ -51,7 +51,12 @@ In [[dificil|hard mode]], falling costs more.
 == Where to start == degrau
 You can start at step 1 or at any step you have already cleared in that Rift. If you start higher, you first pick the [[centelhas|embers]] from the steps you skipped. Repeating a step you have already cleared with that hero gives half the experience.
 
-After step 15 comes Endless, where the steps never stop.
+== After step 15 == quinze
+The normal climb ends at step 15. The bag goes to your inventory right away, and only then does the game ask what to do:
+* **Iniciar o modo difícil (start hard mode):** opens the entrance to that Rift’s [[dificil|hard mode]], where you pick your weapons.
+* **Voltar ao acampamento (back to camp):** ends the climb.
+
+What you earned is already safe either way.
 
 == Distance to the Fugitive == distancia
 The screen shows how many meters are left to reach the [[fugitivo|Fugitive]]. It is 360 at the start of step 1, minus 18 for each step you skipped.
@@ -77,8 +82,8 @@ It fights your way, using what the game has already [[jogar#aprende|learned]] ab
 == Stopping and continuing == continuar
 If the game closes in the middle of a climb, the climb is saved. A **Continuar a subida** (continue the climb) button shows up at camp and takes you back to where you stopped.
 ` },
-dificil: { t: 'Hard mode', s: 'Endless, matched to your strength, and the only place with relics', ficha: [['Opens', 'When you clear the Rift’s step 15'], ['Starts', 'Always at step 1'], ['Ends', 'Never'], ['Only here', '[[conjuntos#reliquias|Relics]] and Echoes']], x: `
-**Hard mode** is another version of each [[fendas|Rift]], with its own button at the entrance. It opens in a Rift once you clear that Rift’s step 15.
+dificil: { t: 'Hard mode', s: 'Endless, matched to your strength, and the only place with relics', ficha: [['Opens', 'When you clear the Rift’s step 15'], ['Starts', 'Always at step 1'], ['Ends', 'Never'], ['Only here', '[[conjuntos#reliquias|Relics]], Echoes, and orders']], x: `
+**Hard mode** is another version of each [[fendas|Rift]], with its own button at the entrance. It opens in a Rift once you clear that Rift’s step 15, and you can [[subida#quinze|go straight in]].
 
 == What changes == muda
 * The climb always starts at step 1, with no free embers, and never ends.
@@ -106,6 +111,29 @@ You lose the whole bag, without saving a single item, and 70% of the climb’s e
 * The first boss of the climb has a 10% chance. Each boss in a row adds 5%, up to 30%.
 * They are always epic or legendary, and the ones you are missing come first.
 * Going back to camp resets the chance to 10%.
+
+== Orders == encomenda
+An **order** (**Encomenda** in the game) lets you choose which piece you want: helmet, armor, boots, or amulet. The button is at the entrance of hard mode, next to Echoes.
+* **Pay:** it costs 240 points. A stone or a crystal is worth 1, and an essence is worth 3.
+* **Pass the trial:** it takes place in a boss fight from step 5 on and asks for the opposite of your habit. Beat the boss with the trial completed, without using auto in that fight.
+* **Collect:** the piece is guaranteed, in the slot you chose. It has a 95% chance of being from the Rift’s set and a 5% chance of being from the [[conjuntos#reliquias|relic]]. Its level and rarity are those of a reward from that step.
+
+If you fail the trial, you can try again at the next boss. If you fall or go back before passing it, the order stays paid for your next climb. A delivered piece goes into the bag and is at risk like everything else. Each Rift holds one order at a time, and only one is delivered per climb.
+
+=== The trials ===
+The game picks one at random from the habits it has already [[jogar#aprende|learned]] about that hero. Another hero gets another trial.
+! Your habit | The trial
+| A favorite reaction | Cause 3 reactions, none of them your favorite
+| Fighting from afar | Land at least half of your hits with a melee weapon
+| Fighting up close | Land at least half of your hits with a ranged weapon
+| Always dodging the same way | Dodge 5 times in other directions, and at most 2 in the usual one
+| Dodging at the last moment | Dodge 3 attacks as soon as the warning appears
+| Dodging sooner than that | Dodge 3 attacks at the last moment
+| Rarely swapping weapons | Swap 8 times, hitting with each weapon
+| Swapping often, or to react | Swap at most 3 times
+| The game doesn’t know yet | Cause 4 reactions
+
+The order screen shows the trial before you pay and warns you when the weapons you picked can’t complete it. During the fight, the count appears under the boss’s health.
 
 == Echoes == ecos
 **Echoes** are extra rules you turn on at the entrance of hard mode, for the whole climb. Each point gives 5% more materials. They don’t change rarity or the chance of a relic.

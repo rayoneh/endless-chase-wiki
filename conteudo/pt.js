@@ -748,7 +748,7 @@ São doze famílias conhecidas. Algumas têm variações próprias de cada Fenda
 São moradores que conseguiram ficar com um pedaço do Coração. Para eles, soltar esse pedaço é desaparecer. Cada um guarda um degrau, e o último é do [[fugitivo|Fugitivo]]. A lista completa está na página de cada Fenda: [[clareira]], [[floresta]], [[arcana]] e [[astral]].
 
 === Por que eles voltam ===
-Depois do degrau 15 começa o Modo Sem Fim, em que os chefes voltam com um número no nome, como Cubo Rei II. São os mesmos moradores, em voltas mais antigas da Fenda, com a força das lascas que se quebraram ali. Já os que surgem no meio de outras lutas perderam o pedaço deles e vieram buscar.
+Do degrau 16 em diante, no [[dificil|modo difícil]], os chefes voltam com um número no nome, como Cubo Rei II. São os mesmos moradores, em voltas mais antigas da Fenda, com a força das lascas que se quebraram ali. Já os que surgem no meio de outras lutas perderam o pedaço deles e vieram buscar.
 ` },
 sobre: { t: 'Sobre esta wiki', s: 'De onde vêm as informações e como elas são escritas',
 ficha: [['Idiomas', 'Português, inglês e chinês simplificado'], ['Assunto', 'Endless Chase']],
@@ -758,7 +758,7 @@ Esta é a wiki de **Endless Chase**. Ela cobre a história, com o mundo de [[vig
 == De onde vêm as informações ==
 Tudo aqui sai dos textos do próprio jogo e da história escrita para ele. Falas entre aspas ou em destaque são as do jogo. Quando algo não foi explicado, a página diz isso.
 
-As páginas das Fendas, das armas, das reações e das habilidades seguem a versão 1.15 com a atualização 9. As [[versoes|novidades do jogo]] mostram o que mudou em cada uma. Os números são lidos dos arquivos do jogo e podem mudar quando o equilíbrio mudar. As imagens das camadas são montagens feitas com a arte do jogo, e não capturas de tela.
+As páginas das Fendas, das armas, das reações e das habilidades seguem a versão 1.15 com a atualização 13. As [[versoes|novidades do jogo]] mostram o que mudou em cada uma. Os números são lidos dos arquivos do jogo e podem mudar quando o equilíbrio mudar. As imagens das camadas são montagens feitas com a arte do jogo, e não capturas de tela.
 
 == Spoilers ==
 Trechos que contam acontecimentos de depois da virada ficam fechados até você tocar neles. Para abrir todos de uma vez, ligue “Mostrar spoilers” no menu. Páginas inteiras sobre esses acontecimentos têm um aviso no topo.
